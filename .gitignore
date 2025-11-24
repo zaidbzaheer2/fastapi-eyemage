@@ -1,3 +1,5 @@
 /app/assets/
 .vscode
+others
+datasets
 /*/**/__pycache__

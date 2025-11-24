@@ -2,14 +2,16 @@ from fastapi import FastAPI
 from app.core.config import settings
 from app.api.routes import api_router
 from app.services.vlm_service import VLMService
+from app.services.llm_service import LLMService
 from contextlib import asynccontextmanager
 from fastapi.middleware.cors import CORSMiddleware
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    vlm_service = VLMService()
-    app.state.vlm_service = vlm_service
+    # vlm_service = VLMService()
+    # app.state.vlm_service = vlm_service
+    # app.state.llm_service = LLMService()
     yield
 
 
